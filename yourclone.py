@@ -65,6 +65,18 @@ st.write(
 )
 st.caption("Try: 'how are you', 'what's your name', 'hobbies', 'introduce yourself', or '/about'.")
 
+if st.button("📌 Show me example questions"):
+    st.info("""
+    Here are some things you can ask me:
+    • how are you  
+    • what's your name  
+    • where are you from  
+    • what is your goal  
+    • 3 words that describe you  
+    • do you see yourself as a thinker or a dreamer  
+    • if you could dedicate your life to one thing, what would it be
+    """)
+    
 # keep chat history
 if "chat" not in st.session_state:
     st.session_state.chat = []
